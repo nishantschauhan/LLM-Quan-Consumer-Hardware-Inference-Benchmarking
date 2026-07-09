@@ -134,7 +134,7 @@ The generated `results.json` dataset is automatically parsed and visualized acro
 
 #### 1. Performance Visualizations (Charts & Graphs)
 
-![Dashboard Performance Charts](../dashboard/public/Graphs.png)
+![Dashboard Performance Charts](./dashboard/public/Graphs.png)
 
 #### 2. Comprehensive Metrics Log (The Telemetry Table)
 This view provides the deep-dive raw data logged directly from the GPU, showcasing the exact relationship between quantization tier, memory consumption, latency, and model accuracy:
