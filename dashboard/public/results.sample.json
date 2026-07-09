@@ -1,0 +1,1193 @@
+{
+  "generated_at": "2026-07-06T14:27:00+00:00",
+  "hardware": {
+    "gpu_name": "NVIDIA GeForce GTX 1650 Ti",
+    "driver_version": "592.27",
+    "cuda_version": "12.6",
+    "total_vram_mb": 4096.0,
+    "cpu": "x86_64",
+    "os": "Linux 6.6.75.1-microsoft-standard-WSL2",
+    "python_version": "3.14.4",
+    "torch_version": "2.13.0+cu126",
+    "transformers_version": "5.13.0"
+  },
+  "runs": [
+    {
+      "run_id": "a563be47-5a27-4056-9984-6a7a085f08a4",
+      "timestamp": "2026-07-06T14:03:00+00:00",
+      "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "model_family": "Qwen",
+      "quantization": "FP16",
+      "status": "success",
+      "error": null,
+      "metrics": {
+        "load_time_s": 3.2,
+        "time_to_first_token_s": 0.18,
+        "throughput_tokens_per_s": 42.5,
+        "total_generation_time_s": 3.19,
+        "output_tokens": 128,
+        "perplexity": 18.42,
+        "peak_vram_mb": 1450
+      },
+      "vram_timeseries": [
+        {
+          "t": 0.0,
+          "vram_mb": 371.58,
+          "phase": "loading"
+        },
+        {
+          "t": 0.32,
+          "vram_mb": 460.55,
+          "phase": "loading"
+        },
+        {
+          "t": 0.64,
+          "vram_mb": 575.45,
+          "phase": "loading"
+        },
+        {
+          "t": 0.96,
+          "vram_mb": 681.3,
+          "phase": "loading"
+        },
+        {
+          "t": 1.28,
+          "vram_mb": 804.09,
+          "phase": "loading"
+        },
+        {
+          "t": 1.6,
+          "vram_mb": 909.7,
+          "phase": "loading"
+        },
+        {
+          "t": 1.92,
+          "vram_mb": 1023.57,
+          "phase": "loading"
+        },
+        {
+          "t": 2.24,
+          "vram_mb": 1106.81,
+          "phase": "loading"
+        },
+        {
+          "t": 2.56,
+          "vram_mb": 1224.26,
+          "phase": "loading"
+        },
+        {
+          "t": 2.88,
+          "vram_mb": 1319.89,
+          "phase": "loading"
+        },
+        {
+          "t": 3.2,
+          "vram_mb": 1373.0,
+          "phase": "inference"
+        },
+        {
+          "t": 3.428,
+          "vram_mb": 1391.49,
+          "phase": "inference"
+        },
+        {
+          "t": 3.656,
+          "vram_mb": 1394.33,
+          "phase": "inference"
+        },
+        {
+          "t": 3.884,
+          "vram_mb": 1401.61,
+          "phase": "inference"
+        },
+        {
+          "t": 4.111,
+          "vram_mb": 1406.27,
+          "phase": "inference"
+        },
+        {
+          "t": 4.339,
+          "vram_mb": 1395.57,
+          "phase": "inference"
+        },
+        {
+          "t": 4.567,
+          "vram_mb": 1377.12,
+          "phase": "inference"
+        },
+        {
+          "t": 4.795,
+          "vram_mb": 1450,
+          "phase": "inference"
+        },
+        {
+          "t": 5.023,
+          "vram_mb": 1360.5,
+          "phase": "inference"
+        },
+        {
+          "t": 5.251,
+          "vram_mb": 1341.26,
+          "phase": "inference"
+        },
+        {
+          "t": 5.479,
+          "vram_mb": 1354.58,
+          "phase": "inference"
+        },
+        {
+          "t": 5.706,
+          "vram_mb": 1360.21,
+          "phase": "inference"
+        },
+        {
+          "t": 5.934,
+          "vram_mb": 1366.84,
+          "phase": "inference"
+        },
+        {
+          "t": 6.162,
+          "vram_mb": 1378.23,
+          "phase": "inference"
+        }
+      ]
+    },
+    {
+      "run_id": "ce358908-31a3-4acb-afc0-fa9f395b7799",
+      "timestamp": "2026-07-06T14:06:00+00:00",
+      "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "model_family": "Qwen",
+      "quantization": "8-bit",
+      "status": "success",
+      "error": null,
+      "metrics": {
+        "load_time_s": 5.1,
+        "time_to_first_token_s": 0.31,
+        "throughput_tokens_per_s": 28.7,
+        "total_generation_time_s": 4.63,
+        "output_tokens": 128,
+        "perplexity": 18.95,
+        "peak_vram_mb": 980
+      },
+      "vram_timeseries": [
+        {
+          "t": 0.0,
+          "vram_mb": 337.88,
+          "phase": "loading"
+        },
+        {
+          "t": 0.51,
+          "vram_mb": 383.42,
+          "phase": "loading"
+        },
+        {
+          "t": 1.02,
+          "vram_mb": 440.26,
+          "phase": "loading"
+        },
+        {
+          "t": 1.53,
+          "vram_mb": 504.54,
+          "phase": "loading"
+        },
+        {
+          "t": 2.04,
+          "vram_mb": 591.22,
+          "phase": "loading"
+        },
+        {
+          "t": 2.55,
+          "vram_mb": 648.07,
+          "phase": "loading"
+        },
+        {
+          "t": 3.06,
+          "vram_mb": 718.33,
+          "phase": "loading"
+        },
+        {
+          "t": 3.57,
+          "vram_mb": 780.17,
+          "phase": "loading"
+        },
+        {
+          "t": 4.08,
+          "vram_mb": 838.53,
+          "phase": "loading"
+        },
+        {
+          "t": 4.59,
+          "vram_mb": 915.79,
+          "phase": "loading"
+        },
+        {
+          "t": 5.1,
+          "vram_mb": 929.06,
+          "phase": "inference"
+        },
+        {
+          "t": 5.431,
+          "vram_mb": 941.23,
+          "phase": "inference"
+        },
+        {
+          "t": 5.761,
+          "vram_mb": 952.76,
+          "phase": "inference"
+        },
+        {
+          "t": 6.092,
+          "vram_mb": 952.45,
+          "phase": "inference"
+        },
+        {
+          "t": 6.423,
+          "vram_mb": 954.61,
+          "phase": "inference"
+        },
+        {
+          "t": 6.754,
+          "vram_mb": 943.97,
+          "phase": "inference"
+        },
+        {
+          "t": 7.084,
+          "vram_mb": 937.04,
+          "phase": "inference"
+        },
+        {
+          "t": 7.415,
+          "vram_mb": 980,
+          "phase": "inference"
+        },
+        {
+          "t": 7.746,
+          "vram_mb": 911.81,
+          "phase": "inference"
+        },
+        {
+          "t": 8.076,
+          "vram_mb": 908.47,
+          "phase": "inference"
+        },
+        {
+          "t": 8.407,
+          "vram_mb": 905.48,
+          "phase": "inference"
+        },
+        {
+          "t": 8.738,
+          "vram_mb": 912.9,
+          "phase": "inference"
+        },
+        {
+          "t": 9.069,
+          "vram_mb": 919.14,
+          "phase": "inference"
+        },
+        {
+          "t": 9.399,
+          "vram_mb": 931.66,
+          "phase": "inference"
+        }
+      ]
+    },
+    {
+      "run_id": "071222cd-acc5-4dea-8e5c-c2d767df8c1c",
+      "timestamp": "2026-07-06T14:09:00+00:00",
+      "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "model_family": "Qwen",
+      "quantization": "4-bit",
+      "status": "success",
+      "error": null,
+      "metrics": {
+        "load_time_s": 4.4,
+        "time_to_first_token_s": 0.27,
+        "throughput_tokens_per_s": 33.1,
+        "total_generation_time_s": 4.11,
+        "output_tokens": 128,
+        "perplexity": 19.87,
+        "peak_vram_mb": 620
+      },
+      "vram_timeseries": [
+        {
+          "t": 0.0,
+          "vram_mb": 295.11,
+          "phase": "loading"
+        },
+        {
+          "t": 0.44,
+          "vram_mb": 318.02,
+          "phase": "loading"
+        },
+        {
+          "t": 0.88,
+          "vram_mb": 349.23,
+          "phase": "loading"
+        },
+        {
+          "t": 1.32,
+          "vram_mb": 375.45,
+          "phase": "loading"
+        },
+        {
+          "t": 1.76,
+          "vram_mb": 408.21,
+          "phase": "loading"
+        },
+        {
+          "t": 2.2,
+          "vram_mb": 459.34,
+          "phase": "loading"
+        },
+        {
+          "t": 2.64,
+          "vram_mb": 481.72,
+          "phase": "loading"
+        },
+        {
+          "t": 3.08,
+          "vram_mb": 511.59,
+          "phase": "loading"
+        },
+        {
+          "t": 3.52,
+          "vram_mb": 529.49,
+          "phase": "loading"
+        },
+        {
+          "t": 3.96,
+          "vram_mb": 577.27,
+          "phase": "loading"
+        },
+        {
+          "t": 4.4,
+          "vram_mb": 583.61,
+          "phase": "inference"
+        },
+        {
+          "t": 4.694,
+          "vram_mb": 593.02,
+          "phase": "inference"
+        },
+        {
+          "t": 4.987,
+          "vram_mb": 607.27,
+          "phase": "inference"
+        },
+        {
+          "t": 5.281,
+          "vram_mb": 603.61,
+          "phase": "inference"
+        },
+        {
+          "t": 5.574,
+          "vram_mb": 601.19,
+          "phase": "inference"
+        },
+        {
+          "t": 5.868,
+          "vram_mb": 599.37,
+          "phase": "inference"
+        },
+        {
+          "t": 6.161,
+          "vram_mb": 596.24,
+          "phase": "inference"
+        },
+        {
+          "t": 6.455,
+          "vram_mb": 620,
+          "phase": "inference"
+        },
+        {
+          "t": 6.749,
+          "vram_mb": 575.28,
+          "phase": "inference"
+        },
+        {
+          "t": 7.042,
+          "vram_mb": 569.39,
+          "phase": "inference"
+        },
+        {
+          "t": 7.336,
+          "vram_mb": 574.16,
+          "phase": "inference"
+        },
+        {
+          "t": 7.629,
+          "vram_mb": 576.54,
+          "phase": "inference"
+        },
+        {
+          "t": 7.923,
+          "vram_mb": 580.91,
+          "phase": "inference"
+        },
+        {
+          "t": 8.216,
+          "vram_mb": 598.75,
+          "phase": "inference"
+        }
+      ]
+    },
+    {
+      "run_id": "e6584424-674d-4fa8-815a-5c80e92596ef",
+      "timestamp": "2026-07-06T14:12:00+00:00",
+      "model_id": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "model_family": "TinyLlama",
+      "quantization": "FP16",
+      "status": "success",
+      "error": null,
+      "metrics": {
+        "load_time_s": 4.8,
+        "time_to_first_token_s": 0.24,
+        "throughput_tokens_per_s": 35.6,
+        "total_generation_time_s": 3.6,
+        "output_tokens": 128,
+        "perplexity": 21.15,
+        "peak_vram_mb": 2380
+      },
+      "vram_timeseries": [
+        {
+          "t": 0.0,
+          "vram_mb": 482.25,
+          "phase": "loading"
+        },
+        {
+          "t": 0.48,
+          "vram_mb": 656.36,
+          "phase": "loading"
+        },
+        {
+          "t": 0.96,
+          "vram_mb": 857.54,
+          "phase": "loading"
+        },
+        {
+          "t": 1.44,
+          "vram_mb": 1040.71,
+          "phase": "loading"
+        },
+        {
+          "t": 1.92,
+          "vram_mb": 1247.24,
+          "phase": "loading"
+        },
+        {
+          "t": 2.4,
+          "vram_mb": 1424.53,
+          "phase": "loading"
+        },
+        {
+          "t": 2.88,
+          "vram_mb": 1609.67,
+          "phase": "loading"
+        },
+        {
+          "t": 3.36,
+          "vram_mb": 1800.08,
+          "phase": "loading"
+        },
+        {
+          "t": 3.84,
+          "vram_mb": 2000.48,
+          "phase": "loading"
+        },
+        {
+          "t": 4.32,
+          "vram_mb": 2182.48,
+          "phase": "loading"
+        },
+        {
+          "t": 4.8,
+          "vram_mb": 2262.35,
+          "phase": "inference"
+        },
+        {
+          "t": 5.057,
+          "vram_mb": 2290.19,
+          "phase": "inference"
+        },
+        {
+          "t": 5.314,
+          "vram_mb": 2299.44,
+          "phase": "inference"
+        },
+        {
+          "t": 5.571,
+          "vram_mb": 2303.99,
+          "phase": "inference"
+        },
+        {
+          "t": 5.829,
+          "vram_mb": 2312.24,
+          "phase": "inference"
+        },
+        {
+          "t": 6.086,
+          "vram_mb": 2289.64,
+          "phase": "inference"
+        },
+        {
+          "t": 6.343,
+          "vram_mb": 2261.17,
+          "phase": "inference"
+        },
+        {
+          "t": 6.6,
+          "vram_mb": 2380,
+          "phase": "inference"
+        },
+        {
+          "t": 6.857,
+          "vram_mb": 2218.73,
+          "phase": "inference"
+        },
+        {
+          "t": 7.114,
+          "vram_mb": 2216.51,
+          "phase": "inference"
+        },
+        {
+          "t": 7.371,
+          "vram_mb": 2220.03,
+          "phase": "inference"
+        },
+        {
+          "t": 7.629,
+          "vram_mb": 2226.17,
+          "phase": "inference"
+        },
+        {
+          "t": 7.886,
+          "vram_mb": 2240.72,
+          "phase": "inference"
+        },
+        {
+          "t": 8.143,
+          "vram_mb": 2269.35,
+          "phase": "inference"
+        }
+      ]
+    },
+    {
+      "run_id": "4761eb5d-92b3-4c19-861d-0e42cc9a2d24",
+      "timestamp": "2026-07-06T14:15:00+00:00",
+      "model_id": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "model_family": "TinyLlama",
+      "quantization": "8-bit",
+      "status": "success",
+      "error": null,
+      "metrics": {
+        "load_time_s": 7.2,
+        "time_to_first_token_s": 0.42,
+        "throughput_tokens_per_s": 22.4,
+        "total_generation_time_s": 5.71,
+        "output_tokens": 128,
+        "perplexity": 21.63,
+        "peak_vram_mb": 1510
+      },
+      "vram_timeseries": [
+        {
+          "t": 0.0,
+          "vram_mb": 405.8,
+          "phase": "loading"
+        },
+        {
+          "t": 0.72,
+          "vram_mb": 502.71,
+          "phase": "loading"
+        },
+        {
+          "t": 1.44,
+          "vram_mb": 626.89,
+          "phase": "loading"
+        },
+        {
+          "t": 2.16,
+          "vram_mb": 734.5,
+          "phase": "loading"
+        },
+        {
+          "t": 2.88,
+          "vram_mb": 819.94,
+          "phase": "loading"
+        },
+        {
+          "t": 3.6,
+          "vram_mb": 952.14,
+          "phase": "loading"
+        },
+        {
+          "t": 4.32,
+          "vram_mb": 1061.89,
+          "phase": "loading"
+        },
+        {
+          "t": 5.04,
+          "vram_mb": 1168.47,
+          "phase": "loading"
+        },
+        {
+          "t": 5.76,
+          "vram_mb": 1271.28,
+          "phase": "loading"
+        },
+        {
+          "t": 6.48,
+          "vram_mb": 1393.43,
+          "phase": "loading"
+        },
+        {
+          "t": 7.2,
+          "vram_mb": 1428.28,
+          "phase": "inference"
+        },
+        {
+          "t": 7.608,
+          "vram_mb": 1447.93,
+          "phase": "inference"
+        },
+        {
+          "t": 8.016,
+          "vram_mb": 1459.17,
+          "phase": "inference"
+        },
+        {
+          "t": 8.424,
+          "vram_mb": 1471.89,
+          "phase": "inference"
+        },
+        {
+          "t": 8.831,
+          "vram_mb": 1467.97,
+          "phase": "inference"
+        },
+        {
+          "t": 9.239,
+          "vram_mb": 1448.79,
+          "phase": "inference"
+        },
+        {
+          "t": 9.647,
+          "vram_mb": 1438.77,
+          "phase": "inference"
+        },
+        {
+          "t": 10.055,
+          "vram_mb": 1510,
+          "phase": "inference"
+        },
+        {
+          "t": 10.463,
+          "vram_mb": 1418.25,
+          "phase": "inference"
+        },
+        {
+          "t": 10.871,
+          "vram_mb": 1410.91,
+          "phase": "inference"
+        },
+        {
+          "t": 11.279,
+          "vram_mb": 1402.32,
+          "phase": "inference"
+        },
+        {
+          "t": 11.686,
+          "vram_mb": 1415.42,
+          "phase": "inference"
+        },
+        {
+          "t": 12.094,
+          "vram_mb": 1427.81,
+          "phase": "inference"
+        },
+        {
+          "t": 12.502,
+          "vram_mb": 1435.44,
+          "phase": "inference"
+        }
+      ]
+    },
+    {
+      "run_id": "aef4052a-d96f-43a6-acbf-8ed36ceddf8d",
+      "timestamp": "2026-07-06T14:18:00+00:00",
+      "model_id": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "model_family": "TinyLlama",
+      "quantization": "4-bit",
+      "status": "success",
+      "error": null,
+      "metrics": {
+        "load_time_s": 6.1,
+        "time_to_first_token_s": 0.35,
+        "throughput_tokens_per_s": 27.9,
+        "total_generation_time_s": 4.59,
+        "output_tokens": 128,
+        "perplexity": 22.71,
+        "peak_vram_mb": 890
+      },
+      "vram_timeseries": [
+        {
+          "t": 0.0,
+          "vram_mb": 341.76,
+          "phase": "loading"
+        },
+        {
+          "t": 0.61,
+          "vram_mb": 388.94,
+          "phase": "loading"
+        },
+        {
+          "t": 1.22,
+          "vram_mb": 450.0,
+          "phase": "loading"
+        },
+        {
+          "t": 1.83,
+          "vram_mb": 496.43,
+          "phase": "loading"
+        },
+        {
+          "t": 2.44,
+          "vram_mb": 534.42,
+          "phase": "loading"
+        },
+        {
+          "t": 3.05,
+          "vram_mb": 598.0,
+          "phase": "loading"
+        },
+        {
+          "t": 3.66,
+          "vram_mb": 642.74,
+          "phase": "loading"
+        },
+        {
+          "t": 4.27,
+          "vram_mb": 723.91,
+          "phase": "loading"
+        },
+        {
+          "t": 4.88,
+          "vram_mb": 776.28,
+          "phase": "loading"
+        },
+        {
+          "t": 5.49,
+          "vram_mb": 828.75,
+          "phase": "loading"
+        },
+        {
+          "t": 6.1,
+          "vram_mb": 842.42,
+          "phase": "inference"
+        },
+        {
+          "t": 6.428,
+          "vram_mb": 846.96,
+          "phase": "inference"
+        },
+        {
+          "t": 6.756,
+          "vram_mb": 866.53,
+          "phase": "inference"
+        },
+        {
+          "t": 7.084,
+          "vram_mb": 870.41,
+          "phase": "inference"
+        },
+        {
+          "t": 7.411,
+          "vram_mb": 855.06,
+          "phase": "inference"
+        },
+        {
+          "t": 7.739,
+          "vram_mb": 855.93,
+          "phase": "inference"
+        },
+        {
+          "t": 8.067,
+          "vram_mb": 841.12,
+          "phase": "inference"
+        },
+        {
+          "t": 8.395,
+          "vram_mb": 890,
+          "phase": "inference"
+        },
+        {
+          "t": 8.723,
+          "vram_mb": 836.28,
+          "phase": "inference"
+        },
+        {
+          "t": 9.051,
+          "vram_mb": 822.15,
+          "phase": "inference"
+        },
+        {
+          "t": 9.379,
+          "vram_mb": 828.04,
+          "phase": "inference"
+        },
+        {
+          "t": 9.706,
+          "vram_mb": 833.74,
+          "phase": "inference"
+        },
+        {
+          "t": 10.034,
+          "vram_mb": 836.77,
+          "phase": "inference"
+        },
+        {
+          "t": 10.362,
+          "vram_mb": 855.29,
+          "phase": "inference"
+        }
+      ]
+    },
+    {
+      "run_id": "0bcc5784-2f92-4085-ac1d-77c3e8af41d6",
+      "timestamp": "2026-07-06T14:21:00+00:00",
+      "model_id": "microsoft/Phi-3-mini-4k-instruct",
+      "model_family": "Phi",
+      "quantization": "FP16",
+      "status": "error",
+      "error": "CUDA Out of Memory",
+      "metrics": {},
+      "vram_timeseries": [
+        {
+          "t": 0.0,
+          "vram_mb": 731.23,
+          "phase": "loading"
+        },
+        {
+          "t": 0.35,
+          "vram_mb": 1158.43,
+          "phase": "loading"
+        },
+        {
+          "t": 0.7,
+          "vram_mb": 1601.8,
+          "phase": "loading"
+        },
+        {
+          "t": 1.05,
+          "vram_mb": 2041.06,
+          "phase": "loading"
+        },
+        {
+          "t": 1.4,
+          "vram_mb": 2458.73,
+          "phase": "loading"
+        },
+        {
+          "t": 1.75,
+          "vram_mb": 2895.59,
+          "phase": "loading"
+        },
+        {
+          "t": 2.1,
+          "vram_mb": 3349.63,
+          "phase": "loading"
+        },
+        {
+          "t": 2.45,
+          "vram_mb": 3772.82,
+          "phase": "loading"
+        },
+        {
+          "t": 2.8,
+          "vram_mb": 4096,
+          "phase": "inference"
+        }
+      ]
+    },
+    {
+      "run_id": "bd5288a3-2ab2-462a-aa1e-f769f1462208",
+      "timestamp": "2026-07-06T14:24:00+00:00",
+      "model_id": "microsoft/Phi-3-mini-4k-instruct",
+      "model_family": "Phi",
+      "quantization": "8-bit",
+      "status": "success",
+      "error": null,
+      "metrics": {
+        "load_time_s": 18.3,
+        "time_to_first_token_s": 0.89,
+        "throughput_tokens_per_s": 11.2,
+        "total_generation_time_s": 11.43,
+        "output_tokens": 128,
+        "perplexity": 14.28,
+        "peak_vram_mb": 3820
+      },
+      "vram_timeseries": [
+        {
+          "t": 0.0,
+          "vram_mb": 639.97,
+          "phase": "loading"
+        },
+        {
+          "t": 1.83,
+          "vram_mb": 947.51,
+          "phase": "loading"
+        },
+        {
+          "t": 3.66,
+          "vram_mb": 1270.06,
+          "phase": "loading"
+        },
+        {
+          "t": 5.49,
+          "vram_mb": 1592.9,
+          "phase": "loading"
+        },
+        {
+          "t": 7.32,
+          "vram_mb": 1919.85,
+          "phase": "loading"
+        },
+        {
+          "t": 9.15,
+          "vram_mb": 2228.54,
+          "phase": "loading"
+        },
+        {
+          "t": 10.98,
+          "vram_mb": 2547.69,
+          "phase": "loading"
+        },
+        {
+          "t": 12.81,
+          "vram_mb": 2862.65,
+          "phase": "loading"
+        },
+        {
+          "t": 14.64,
+          "vram_mb": 3198.89,
+          "phase": "loading"
+        },
+        {
+          "t": 16.47,
+          "vram_mb": 3506.27,
+          "phase": "loading"
+        },
+        {
+          "t": 18.3,
+          "vram_mb": 3635.49,
+          "phase": "inference"
+        },
+        {
+          "t": 19.116,
+          "vram_mb": 3671.38,
+          "phase": "inference"
+        },
+        {
+          "t": 19.933,
+          "vram_mb": 3686.42,
+          "phase": "inference"
+        },
+        {
+          "t": 20.749,
+          "vram_mb": 3701.02,
+          "phase": "inference"
+        },
+        {
+          "t": 21.566,
+          "vram_mb": 3701.17,
+          "phase": "inference"
+        },
+        {
+          "t": 22.382,
+          "vram_mb": 3670.15,
+          "phase": "inference"
+        },
+        {
+          "t": 23.199,
+          "vram_mb": 3633.9,
+          "phase": "inference"
+        },
+        {
+          "t": 24.015,
+          "vram_mb": 3820,
+          "phase": "inference"
+        },
+        {
+          "t": 24.831,
+          "vram_mb": 3572.32,
+          "phase": "inference"
+        },
+        {
+          "t": 25.648,
+          "vram_mb": 3553.88,
+          "phase": "inference"
+        },
+        {
+          "t": 26.464,
+          "vram_mb": 3560.29,
+          "phase": "inference"
+        },
+        {
+          "t": 27.281,
+          "vram_mb": 3580.02,
+          "phase": "inference"
+        },
+        {
+          "t": 28.097,
+          "vram_mb": 3602.7,
+          "phase": "inference"
+        },
+        {
+          "t": 28.914,
+          "vram_mb": 3638.99,
+          "phase": "inference"
+        }
+      ]
+    },
+    {
+      "run_id": "84002c4e-ff87-4d5f-9274-fe9d355b7e4f",
+      "timestamp": "2026-07-06T14:27:00+00:00",
+      "model_id": "microsoft/Phi-3-mini-4k-instruct",
+      "model_family": "Phi",
+      "quantization": "4-bit",
+      "status": "success",
+      "error": null,
+      "metrics": {
+        "load_time_s": 14.6,
+        "time_to_first_token_s": 0.61,
+        "throughput_tokens_per_s": 16.8,
+        "total_generation_time_s": 7.62,
+        "output_tokens": 128,
+        "perplexity": 15.02,
+        "peak_vram_mb": 2340
+      },
+      "vram_timeseries": [
+        {
+          "t": 0.0,
+          "vram_mb": 501.21,
+          "phase": "loading"
+        },
+        {
+          "t": 1.46,
+          "vram_mb": 684.27,
+          "phase": "loading"
+        },
+        {
+          "t": 2.92,
+          "vram_mb": 868.85,
+          "phase": "loading"
+        },
+        {
+          "t": 4.38,
+          "vram_mb": 1059.99,
+          "phase": "loading"
+        },
+        {
+          "t": 5.84,
+          "vram_mb": 1241.6,
+          "phase": "loading"
+        },
+        {
+          "t": 7.3,
+          "vram_mb": 1434.2,
+          "phase": "loading"
+        },
+        {
+          "t": 8.76,
+          "vram_mb": 1590.91,
+          "phase": "loading"
+        },
+        {
+          "t": 10.22,
+          "vram_mb": 1783.32,
+          "phase": "loading"
+        },
+        {
+          "t": 11.68,
+          "vram_mb": 1964.7,
+          "phase": "loading"
+        },
+        {
+          "t": 13.14,
+          "vram_mb": 2163.65,
+          "phase": "loading"
+        },
+        {
+          "t": 14.6,
+          "vram_mb": 2218.98,
+          "phase": "inference"
+        },
+        {
+          "t": 15.144,
+          "vram_mb": 2240.48,
+          "phase": "inference"
+        },
+        {
+          "t": 15.689,
+          "vram_mb": 2261.56,
+          "phase": "inference"
+        },
+        {
+          "t": 16.233,
+          "vram_mb": 2268.43,
+          "phase": "inference"
+        },
+        {
+          "t": 16.777,
+          "vram_mb": 2262.01,
+          "phase": "inference"
+        },
+        {
+          "t": 17.321,
+          "vram_mb": 2247.01,
+          "phase": "inference"
+        },
+        {
+          "t": 17.866,
+          "vram_mb": 2236.38,
+          "phase": "inference"
+        },
+        {
+          "t": 18.41,
+          "vram_mb": 2340,
+          "phase": "inference"
+        },
+        {
+          "t": 18.954,
+          "vram_mb": 2193.36,
+          "phase": "inference"
+        },
+        {
+          "t": 19.499,
+          "vram_mb": 2178.06,
+          "phase": "inference"
+        },
+        {
+          "t": 20.043,
+          "vram_mb": 2170.93,
+          "phase": "inference"
+        },
+        {
+          "t": 20.587,
+          "vram_mb": 2197.97,
+          "phase": "inference"
+        },
+        {
+          "t": 21.131,
+          "vram_mb": 2215.3,
+          "phase": "inference"
+        },
+        {
+          "t": 21.676,
+          "vram_mb": 2240.57,
+          "phase": "inference"
+        }
+      ]
+    }
+  ]
+}
